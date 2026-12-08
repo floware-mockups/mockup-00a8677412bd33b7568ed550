@@ -1,0 +1,166 @@
+{
+  "title": "Gestione delle pratiche allo sportello",
+  "description": "Elenco delle richieste dei cittadini con stato, scadenza e registrazione di nuove pratiche.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "pratiche-sportello",
+      "title": "Pratiche allo sportello",
+      "description": "Consulta le richieste e controlla lo stato di avanzamento e le scadenze.",
+      "metrics": [
+        {
+          "label": "Pratiche aperte",
+          "value": "18"
+        },
+        {
+          "label": "In lavorazione",
+          "value": "9"
+        },
+        {
+          "label": "In scadenza entro 7 giorni",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Servizio richiesto",
+        "Stato",
+        "Scadenza"
+      ],
+      "rows": [
+        [
+          "SP-2041",
+          "Rilascio attestazione",
+          "Ricevuta",
+          "18/06/2025"
+        ],
+        [
+          "SP-2042",
+          "Iscrizione al servizio civico",
+          "In verifica",
+          "19/06/2025"
+        ],
+        [
+          "SP-2043",
+          "Richiesta agevolazione",
+          "In lavorazione",
+          "20/06/2025"
+        ],
+        [
+          "SP-2044",
+          "Aggiornamento anagrafico",
+          "Completata",
+          "16/06/2025"
+        ],
+        [
+          "SP-2045",
+          "Permesso temporaneo",
+          "In verifica",
+          "23/06/2025"
+        ],
+        [
+          "SP-2046",
+          "Rilascio attestazione",
+          "In lavorazione",
+          "24/06/2025"
+        ],
+        [
+          "SP-2047",
+          "Iscrizione al servizio civico",
+          "Ricevuta",
+          "25/06/2025"
+        ],
+        [
+          "SP-2048",
+          "Richiesta agevolazione",
+          "In lavorazione",
+          "26/06/2025"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Servizio richiesto",
+        "Stato",
+        "Scadenza"
+      ]
+    },
+    {
+      "id": "scadenze-pratiche",
+      "title": "Scadenze",
+      "description": "Elenco delle scadenze prossime e delle attività da completare.",
+      "metrics": [
+        {
+          "label": "Entro 3 giorni",
+          "value": "2"
+        },
+        {
+          "label": "Entro 7 giorni",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Servizio richiesto",
+        "Scadenza",
+        "Attività da completare"
+      ],
+      "rows": [
+        [
+          "SP-2041",
+          "Rilascio attestazione",
+          "18/06/2025",
+          "Verificare i dati dichiarati"
+        ],
+        [
+          "SP-2042",
+          "Iscrizione al servizio civico",
+          "19/06/2025",
+          "Controllare i requisiti"
+        ],
+        [
+          "SP-2043",
+          "Richiesta agevolazione",
+          "20/06/2025",
+          "Completare la valutazione"
+        ],
+        [
+          "SP-2045",
+          "Permesso temporaneo",
+          "23/06/2025",
+          "Confermare la documentazione"
+        ],
+        [
+          "SP-2046",
+          "Rilascio attestazione",
+          "24/06/2025",
+          "Preparare l'esito"
+        ],
+        [
+          "SP-2047",
+          "Iscrizione al servizio civico",
+          "25/06/2025",
+          "Comunicare la decisione"
+        ],
+        [
+          "SP-2048",
+          "Richiesta agevolazione",
+          "26/06/2025",
+          "Verificare la pratica"
+        ],
+        [
+          "SP-2049",
+          "Aggiornamento anagrafico",
+          "27/06/2025",
+          "Concludere l'aggiornamento"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Servizio richiesto",
+        "Scadenza",
+        "Attività da completare"
+      ]
+    }
+  ],
+  "layout": "sportello"
+}
